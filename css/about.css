@@ -85,6 +85,7 @@
 @media (max-width: 768px) {
     .hero-details {
         padding: 2rem;
+
     }
 
     .hero-section::before {
@@ -92,12 +93,17 @@
         height: 300px;
         top: -25%;
         right: -5%;
+
     }
 }
 
 @media (max-width: 480px) {
+    .hero-section{
+        height: 300px;
+    }
     .hero-details {
         padding: 1.5rem;
+
     }
 
     .description,
